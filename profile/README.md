@@ -1,1 +1,3 @@
 ## Hi there 👋 here you will find everything you need to create collections of UI components
+
+βuildΥ is a website builder built on Tailwind: βuildΥ literally means build with tw. It also carries the letter of Pythagoras. Ancient thinkers drew the Y as a single stem that splits into two branches: the moment every path reaches a choice. βuildΥ starts at β, a fast prototype and an MVP to test your idea. Then comes the fork. One branch lets the idea go. The other grows it into a real product with real engineers and real code. βuildΥ is built for that second branch: the same blocks, the same Tailwind tokens and the same codebase carry you from first sprout to production, with no rewrite on the way
